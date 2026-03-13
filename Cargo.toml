@@ -1,0 +1,10 @@
+[package]
+name = "hyperkline"
+version = "0.1.0"
+edition = "2024"
+description = "HyperKline — A high-performance Hyperliquid USDT-M perpetual futures trading terminal built with Rust & GPUI"
+license = "MIT"
+repository = "https://github.com/HyperKline/HyperKline"
+homepage = "https://hyperkline.xyz"
+
+[dependencies]
