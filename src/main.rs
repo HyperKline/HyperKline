@@ -1,3 +1,3 @@
 fn main() {
-    println!("HyperKline — Hyperliquid USDT-M Perpetual Futures Desktop Client");
+    println!("HyperKline — Hyperliquid Perpetual Futures Desktop Client");
 }
