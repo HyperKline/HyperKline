@@ -1,3 +1,3 @@
 fn main() {
-    println!("HyperKline — Hyperliquid Trading Terminal");
+    println!("HyperKline — Hyperliquid USDT-M Perpetual Futures Desktop Client");
 }
